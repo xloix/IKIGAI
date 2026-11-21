@@ -6,12 +6,14 @@ using Firebase;
 using Firebase.Auth;
 using Firebase.Database;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class DatabaseManager : MonoBehaviour {
     public static DatabaseManager instance;
     void Awake() {
         if (instance != null & instance != this) Destroy(this.gameObject);
         if (instance == null) instance = this;
+        DontDestroyOnLoad(this.gameObject);
     }
     public static FirebaseAuth auth {get; private set;}
     private static DatabaseReference dbReference;
@@ -23,6 +25,10 @@ public class DatabaseManager : MonoBehaviour {
         );
         dbReference = db.RootReference;
 
+        FirebaseUser curUser = auth.CurrentUser;
+        if (curUser == null) {
+            SceneManager.LoadScene(1);
+        }
     }
 
     // ==================== USER CREATION =====================
@@ -63,6 +69,11 @@ public class DatabaseManager : MonoBehaviour {
 
     private static string UsernameToEmail (string username) {
         return username.Trim() + "@sweetbook.ikigai.com";
+    }
+
+    // =========================== SIGN OUT =================================
+    public static void SignOut() {
+        auth.SignOut();
     }
 
     // ================ GET DATA ===============================
