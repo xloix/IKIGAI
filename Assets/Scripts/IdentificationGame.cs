@@ -108,7 +108,7 @@ public class IdentificationGame : MonoBehaviour {
     }
 
     public void BackToHome() {
-        SceneManager.LoadScene(2);
+        SceneManager.LoadScene(1);
     }
 
     public TestQuestions GetRandomQuestion() {

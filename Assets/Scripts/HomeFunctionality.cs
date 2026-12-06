@@ -9,6 +9,6 @@ public class HomeFunctionality : MonoBehaviour
     public void SignOut() {
         //will issue a popup beforehand,,, in the future
         DatabaseManager.SignOut();
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(0);
     }
 }

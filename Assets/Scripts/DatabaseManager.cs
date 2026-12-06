@@ -27,7 +27,7 @@ public class DatabaseManager : MonoBehaviour {
 
         FirebaseUser curUser = auth.CurrentUser;
         if (curUser == null) {
-            SceneManager.LoadScene(1);
+            SceneManager.LoadScene(0);
         }
     }
 

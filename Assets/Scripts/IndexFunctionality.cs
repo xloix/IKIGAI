@@ -56,7 +56,7 @@ public class IndexFunctionality : MonoBehaviour
         if (String.IsNullOrEmpty(g_selectedGuest)) {
             Debug.LogWarning("oops, no guest profile selected.");
         } else {
-            SceneManager.LoadScene(2);
+            SceneManager.LoadScene(1);
         }
     }
     //called when the player logs in through the log in panel
@@ -64,9 +64,9 @@ public class IndexFunctionality : MonoBehaviour
         Debug.Log("attempting to log in");
         bool inputsFilled = !String.IsNullOrEmpty(l_userField.text) && !String.IsNullOrEmpty(l_passField.text);
         if (inputsFilled) {
-            bool userCreated = await DatabaseManager.LoginUser(r_userField.text, r_passField.text);
+            bool userCreated = await DatabaseManager.LoginUser(l_userField.text, l_passField.text);
             if (userCreated)
-                SceneManager.LoadScene(2);
+                SceneManager.LoadScene(1);
         } else {
             Debug.LogWarning("oops, inputs aren't completely filled yet.");
         }
@@ -81,7 +81,7 @@ public class IndexFunctionality : MonoBehaviour
         if (inputsFilled) {
             bool userCreated = await DatabaseManager.CreateUser(r_emailField.text, r_userField.text, r_passField.text, r_repassField.text);
             if (userCreated)
-                SceneManager.LoadScene(2);
+                SceneManager.LoadScene(1);
         } else {
             Debug.LogWarning("oops, inputs aren't completely filled yet.");
         }
