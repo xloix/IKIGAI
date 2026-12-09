@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: e6ea0b236bc91ae408d3386eed4d22fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8507902381086895842
+    second: Cupped Hands Holding a Heart_0
+  - first:
+      213: -2733975691973131417
+    second: Cupped Hands Holding a Heart_1
+  - first:
+      213: 3351255221509794761
+    second: Cupped Hands Holding a Heart_2
+  - first:
+      213: 978642876641791227
+    second: Cupped Hands Holding a Heart_3
+  - first:
+      213: 2161772756257126482
+    second: Cupped Hands Holding a Heart_4
+  - first:
+      213: 9129014127184805669
+    second: Cupped Hands Holding a Heart_5
+  - first:
+      213: 6128755687820451352
+    second: Cupped Hands Holding a Heart_6
+  - first:
+      213: -2330517554235044268
+    second: Cupped Hands Holding a Heart_7
+  - first:
+      213: -5634645204053830940
+    second: Cupped Hands Holding a Heart_8
+  - first:
+      213: -7624691167077326093
+    second: Cupped Hands Holding a Heart_9
+  - first:
+      213: 7531847872423060042
+    second: Cupped Hands Holding a Heart_10
+  - first:
+      213: 6649825778238026643
+    second: Cupped Hands Holding a Heart_11
+  - first:
+      213: -6055281457966124943
+    second: Cupped Hands Holding a Heart_12
+  - first:
+      213: 2625575082019659000
+    second: Cupped Hands Holding a Heart_13
+  - first:
+      213: -4218437013279333229
+    second: Cupped Hands Holding a Heart_14
+  - first:
+      213: 2387860194431152608
+    second: Cupped Hands Holding a Heart_15
+  - first:
+      213: -8068350371545019670
+    second: Cupped Hands Holding a Heart_16
+  - first:
+      213: -885300391777225920
+    second: Cupped Hands Holding a Heart_17
+  - first:
+      213: -7700616704335656847
+    second: Cupped Hands Holding a Heart_18
+  - first:
+      213: 1155278078205655569
+    second: Cupped Hands Holding a Heart_19
+  - first:
+      213: -8464981554750796049
+    second: Cupped Hands Holding a Heart_20
+  - first:
+      213: -3742994654714156957
+    second: Cupped Hands Holding a Heart_21
+  - first:
+      213: -4100184245450538509
+    second: Cupped Hands Holding a Heart_22
+  - first:
+      213: 7062363160776192353
+    second: Cupped Hands Holding a Heart_23
+  - first:
+      213: 7516803662280037723
+    second: Cupped Hands Holding a Heart_24
+  - first:
+      213: 4532115822282917629
+    second: Cupped Hands Holding a Heart_25
+  - first:
+      213: 8374746822113146925
+    second: Cupped Hands Holding a Heart_26
+  - first:
+      213: -8088114206983855351
+    second: Cupped Hands Holding a Heart_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 994
+        width: 106
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee62688324221670800000000000000
+      internalID: 8507902381086895842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1228
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7638367e797fe0ad0800000000000000
+      internalID: -2733975691973131417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1197
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cba3c54edc028e20800000000000000
+      internalID: 3351255221509794761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_3
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1189
+        width: 65
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc4330e286d49d00800000000000000
+      internalID: 978642876641791227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_4
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1176
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258b2d54ed8200e10800000000000000
+      internalID: 2161772756257126482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1187
+        width: 90
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f7f582bf5c0be70800000000000000
+      internalID: 9129014127184805669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_6
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1221
+        width: 140
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e51b793d6bd0550800000000000000
+      internalID: 6128755687820451352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_7
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1140
+        width: 148
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e020dc1a658afd0800000000000000
+      internalID: -2330517554235044268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_8
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 1223
+        width: 64
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e253016a08bdc1b0800000000000000
+      internalID: -5634645204053830940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_9
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1211
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f22c48e7c7af2690800000000000000
+      internalID: -7624691167077326093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_10
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 1191
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42ee0a0cbf768860800000000000000
+      internalID: 7531847872423060042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_11
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 1222
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393fc12205de84c50800000000000000
+      internalID: 6649825778238026643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_12
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1193
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1707be2a89157fba0800000000000000
+      internalID: -6055281457966124943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_13
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1205
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc16ee40aaef6420800000000000000
+      internalID: 2625575082019659000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_14
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1195
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394202cf2e91575c0800000000000000
+      internalID: -4218437013279333229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_15
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1122
+        width: 170
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e13d560232632120800000000000000
+      internalID: 2387860194431152608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_16
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 1160
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea0ba4c516770090800000000000000
+      internalID: -8068350371545019670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1155
+        height: 1142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043ba94fbf7c6b3f0800000000000000
+      internalID: -885300391777225920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1098
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17842a238e9e12590800000000000000
+      internalID: -7700616704335656847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_19
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 1018
+        width: 88
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a7e3c8a4f580010800000000000000
+      internalID: 1155278078205655569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 970
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee48d61028568a80800000000000000
+      internalID: -8464981554750796049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 793
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368a39951363e0cc0800000000000000
+      internalID: -3742994654714156957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_22
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 602
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1844807283917c0800000000000000
+      internalID: -4100184245450538509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_23
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 531
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161bed070ed820260800000000000000
+      internalID: 7062363160776192353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b559e88ea1d015860800000000000000
+      internalID: 7516803662280037723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_25
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 11
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6c914045f45ee30800000000000000
+      internalID: 4532115822282917629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_26
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 35
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28b2e70dd3193470800000000000000
+      internalID: 8374746822113146925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cupped Hands Holding a Heart_27
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 9
+        width: 55
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903efed3bfe31cf80800000000000000
+      internalID: -8088114206983855351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cupped Hands Holding a Heart_0: 8507902381086895842
+      Cupped Hands Holding a Heart_1: -2733975691973131417
+      Cupped Hands Holding a Heart_10: 7531847872423060042
+      Cupped Hands Holding a Heart_11: 6649825778238026643
+      Cupped Hands Holding a Heart_12: -6055281457966124943
+      Cupped Hands Holding a Heart_13: 2625575082019659000
+      Cupped Hands Holding a Heart_14: -4218437013279333229
+      Cupped Hands Holding a Heart_15: 2387860194431152608
+      Cupped Hands Holding a Heart_16: -8068350371545019670
+      Cupped Hands Holding a Heart_17: -885300391777225920
+      Cupped Hands Holding a Heart_18: -7700616704335656847
+      Cupped Hands Holding a Heart_19: 1155278078205655569
+      Cupped Hands Holding a Heart_2: 3351255221509794761
+      Cupped Hands Holding a Heart_20: -8464981554750796049
+      Cupped Hands Holding a Heart_21: -3742994654714156957
+      Cupped Hands Holding a Heart_22: -4100184245450538509
+      Cupped Hands Holding a Heart_23: 7062363160776192353
+      Cupped Hands Holding a Heart_24: 7516803662280037723
+      Cupped Hands Holding a Heart_25: 4532115822282917629
+      Cupped Hands Holding a Heart_26: 8374746822113146925
+      Cupped Hands Holding a Heart_27: -8088114206983855351
+      Cupped Hands Holding a Heart_3: 978642876641791227
+      Cupped Hands Holding a Heart_4: 2161772756257126482
+      Cupped Hands Holding a Heart_5: 9129014127184805669
+      Cupped Hands Holding a Heart_6: 6128755687820451352
+      Cupped Hands Holding a Heart_7: -2330517554235044268
+      Cupped Hands Holding a Heart_8: -5634645204053830940
+      Cupped Hands Holding a Heart_9: -7624691167077326093
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

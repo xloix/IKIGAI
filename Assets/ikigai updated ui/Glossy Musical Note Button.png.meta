@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 108f9e9aa837ffa43aba2b1a7913dd83
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8599867829369786479
+    second: Glossy Musical Note Button_0
+  - first:
+      213: 4552520042662054608
+    second: Glossy Musical Note Button_1
+  - first:
+      213: -6788479847694971206
+    second: Glossy Musical Note Button_2
+  - first:
+      213: -2771891217116657603
+    second: Glossy Musical Note Button_3
+  - first:
+      213: 6964240324482728627
+    second: Glossy Musical Note Button_4
+  - first:
+      213: 3952821256285840890
+    second: Glossy Musical Note Button_5
+  - first:
+      213: 5549074788974491724
+    second: Glossy Musical Note Button_6
+  - first:
+      213: -1066551818280816275
+    second: Glossy Musical Note Button_7
+  - first:
+      213: 3473013953745182060
+    second: Glossy Musical Note Button_8
+  - first:
+      213: 208539315721120226
+    second: Glossy Musical Note Button_9
+  - first:
+      213: 748205682947981646
+    second: Glossy Musical Note Button_10
+  - first:
+      213: 4483885966029874733
+    second: Glossy Musical Note Button_11
+  - first:
+      213: 4135604404150763716
+    second: Glossy Musical Note Button_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1249
+        height: 1245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19faa13f5c127a880800000000000000
+      internalID: -8599867829369786479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 913
+        width: 90
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dac7b7cbdccd2f30800000000000000
+      internalID: 4552520042662054608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_2
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 1101
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe4e31ab897ac1a0800000000000000
+      internalID: -6788479847694971206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_3
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1042
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d388cb7cf934889d0800000000000000
+      internalID: -2771891217116657603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_4
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1053
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b28e3f4da3f5a060800000000000000
+      internalID: 6964240324482728627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 844
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5e7895dfd3bd630800000000000000
+      internalID: 3952821256285840890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_6
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 314
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4876ecce16420d40800000000000000
+      internalID: 5549074788974491724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_7
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 120
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6133d8a5c8d231f0800000000000000
+      internalID: -1066551818280816275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_8
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 34
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dd4f44acf923030800000000000000
+      internalID: 3473013953745182060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_9
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 38
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9a24b1761e4e200800000000000000
+      internalID: 208539315721120226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_10
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 39
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e410b0fba19226a00800000000000000
+      internalID: 748205682947981646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_11
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 37
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26e19a8786f93e30800000000000000
+      internalID: 4483885966029874733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Musical Note Button_12
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c082f05b4e946930800000000000000
+      internalID: 4135604404150763716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Musical Note Button_0: -8599867829369786479
+      Glossy Musical Note Button_1: 4552520042662054608
+      Glossy Musical Note Button_10: 748205682947981646
+      Glossy Musical Note Button_11: 4483885966029874733
+      Glossy Musical Note Button_12: 4135604404150763716
+      Glossy Musical Note Button_2: -6788479847694971206
+      Glossy Musical Note Button_3: -2771891217116657603
+      Glossy Musical Note Button_4: 6964240324482728627
+      Glossy Musical Note Button_5: 3952821256285840890
+      Glossy Musical Note Button_6: 5549074788974491724
+      Glossy Musical Note Button_7: -1066551818280816275
+      Glossy Musical Note Button_8: 3473013953745182060
+      Glossy Musical Note Button_9: 208539315721120226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
