@@ -1,11 +1,17 @@
+using System;
+using System.Linq;
+
 public class Activity {
     public string id;
-    public string name, subjectId;
-    public int rounds;
+    public string name, description;
+    public int numRounds;
+    public Question[] questions;
+    public ActivityType type = 0;
 
-    public Activity (string id, string n, int r) {
-        subjectId = id;
+    public Activity (string n, string d, int r) {
+        id = Guid.NewGuid().ToString();
         name = n;
-        rounds = r;
+        description = d;
+        numRounds = r;
     }
 }
