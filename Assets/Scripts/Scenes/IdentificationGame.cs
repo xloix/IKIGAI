@@ -13,6 +13,7 @@ public class IdentificationGame : MonoBehaviour {
     [SerializeField] GameObject correctAnswer, wrongAnswer, resultScreen;
     [SerializeField] Text questionText, resultsText;
     [SerializeField] int rounds = 5;
+    [SerializeField] private AudioClip hurray, aww;
     int mistakes = 0;
     public static bool canAnswer {get; private set;}
     
@@ -77,6 +78,7 @@ public class IdentificationGame : MonoBehaviour {
         if (iae.answer != curAnswer.answer) {
             ++mistakes;
             Debug.Log("blehhh wrong answer");
+            AudioManager.instance.PlaySoundClip(aww, transform, 1f);
             correctAnswer.SetActive(false);
             wrongAnswer.SetActive(true);
             Invoke("HideUI", 2f);
@@ -84,6 +86,7 @@ public class IdentificationGame : MonoBehaviour {
         } else {
             ++questionInd;
             Debug.Log("yippieee right answer!!@!");
+            AudioManager.instance.PlaySoundClip(hurray, transform, 1f);
             if (questionInd < rounds) StartCoroutine(StartLoadQuestion());
             correctAnswer.SetActive(true);
             wrongAnswer.SetActive(false);

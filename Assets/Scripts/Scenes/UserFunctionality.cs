@@ -31,6 +31,7 @@ public class UserFunctionality : MonoBehaviour {
         //initialize domains within department
         foreach (Domain d in curDept.domains) {
             DomainButton db = Instantiate(domainBut, domContent).GetComponent<DomainButton>();
+            db.domn = d;
             db.domText.text = d.key;
             // set the texts and functions here
         }
@@ -41,7 +42,7 @@ public class UserFunctionality : MonoBehaviour {
 
     void LoadActivities() {
         curDomain = curDept.domains[0];
-        foreach (Domain d in curDept.domains) {
+        foreach (Activity a in curDomain.activities) {
             Instantiate(activityBut, actContent);
             // set the texts here
         }

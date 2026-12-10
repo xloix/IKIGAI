@@ -285,9 +285,57 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 763373434}
     m_Modifications:
+    - target: {fileID: 319852714753295632, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 763373435}
+    - target: {fileID: 319852714753295632, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MakeSound
+      objectReference: {fileID: 0}
+    - target: {fileID: 319852714753295632, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UIManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 319852714753295632, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 1892828064497164836, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
       propertyPath: m_Name
       value: Accessibility
+      objectReference: {fileID: 0}
+    - target: {fileID: 1922115717973936654, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 763373435}
+    - target: {fileID: 1922115717973936654, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MakeSound
+      objectReference: {fileID: 0}
+    - target: {fileID: 1922115717973936654, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UIManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1922115717973936654, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6271978787024050104, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 763373435}
+    - target: {fileID: 6271978787024050104, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MakeSound
+      objectReference: {fileID: 0}
+    - target: {fileID: 6271978787024050104, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UIManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6271978787024050104, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7055285119042661171, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
       propertyPath: m_Pivot.x
@@ -368,6 +416,22 @@ PrefabInstance:
     - target: {fileID: 7055285119042661171, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7455924702477185704, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 763373435}
+    - target: {fileID: 7455924702477185704, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MakeSound
+      objectReference: {fileID: 0}
+    - target: {fileID: 7455924702477185704, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UIManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7455924702477185704, guid: 596aa183c28ff0ec695f5553fb18ea02, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -469,6 +533,8 @@ MonoBehaviour:
   questionText: {fileID: 1420843854}
   resultsText: {fileID: 1994897397}
   rounds: 10
+  hurray: {fileID: 8300000, guid: b334b223843498be8bab992752058983, type: 3}
+  aww: {fileID: 8300000, guid: 9c675e7bccb6015199fd9079642cdf11, type: 3}
 --- !u!1 &293841016
 GameObject:
   m_ObjectHideFlags: 0
@@ -665,6 +731,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7b63b1370e546bd95bdf71313100aea1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
+  click: {fileID: 8300000, guid: ecd59317b4ab4e029b10b7b7bab84f5e, type: 3}
 --- !u!1 &846785110
 GameObject:
   m_ObjectHideFlags: 0

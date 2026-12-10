@@ -12,6 +12,7 @@ public class AudioManager : MonoBehaviour {
         source.clip = clip;
         source.volume = volume;
         float clipLength = source.clip.length;
+        source.Play();
 
         Destroy(source.gameObject, clipLength);
     }
