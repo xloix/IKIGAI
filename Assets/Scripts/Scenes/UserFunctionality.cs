@@ -32,7 +32,7 @@ public class UserFunctionality : MonoBehaviour {
         foreach (Domain d in curDept.domains) {
             DomainButton db = Instantiate(domainBut, domContent).GetComponent<DomainButton>();
             db.domn = d;
-            db.domText.text = d.key;
+            db.domText.text = d.name;
             // set the texts and functions here
         }
 

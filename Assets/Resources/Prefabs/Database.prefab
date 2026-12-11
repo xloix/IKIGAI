@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3908918881001570129}
   - component: {fileID: 6618339482655236736}
   - component: {fileID: 4255565072671334747}
+  - component: {fileID: 7338081258299959539}
   - component: {fileID: 1757953452244936148}
   m_Layer: 0
   m_Name: Database
@@ -76,6 +77,19 @@ MonoBehaviour:
   - {fileID: 8300000, guid: e875be53dfaa7a8be8155988133a9900, type: 3}
   - {fileID: 8300000, guid: b83d1af60cc64dae5bb4de8c279f0a50, type: 3}
   - {fileID: 8300000, guid: 6cf4cf465fd970d238dc31f8a3eda7d8, type: 3}
+--- !u!114 &7338081258299959539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097536726012074704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdd2e25129557de94bbe6480d0490e86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  test: {fileID: 0}
 --- !u!82 &1757953452244936148
 AudioSource:
   m_ObjectHideFlags: 0

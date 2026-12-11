@@ -1,16 +1,14 @@
 using UnityEngine;
+using UnityEngine.UI;
 
-public class GameManager : MonoBehaviour
-{
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
+public class GameManager : MonoBehaviour {
+    public static GameManager instance;
+    void Awake() {
+        if (instance == null) instance = this;
     }
+    public Activity curActivity {get; private set;}
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+    public void SetActivity (Activity a) {
+        curActivity = a;
     }
 }
